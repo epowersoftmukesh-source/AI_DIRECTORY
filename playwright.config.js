@@ -1,0 +1,1 @@
+module.exports = { testDir: 'tests', timeout: 30000, reporter: [['list'], ['html']] };
